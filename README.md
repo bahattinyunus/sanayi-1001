@@ -204,3 +204,7 @@ Kütüphane sürekli büyüyecek canlı bir organizmadır. Önümüzdeki çeyrek
 Bu kütüphane, makine mühendislerinin, yazılımcıların ve atölye ustalarının bilgi paylaşımına açıktır. Bilgi kirliliğini önlemek adına eklemek istediğiniz değişiklikleri (Pull Request) veya konuları, [Katkıda Bulunma Rehberi (CONTRIBUTING.md)](CONTRIBUTING.md) ve [Davranış Kuralları](CODE_OF_CONDUCT.md) doğrultusunda Github şablonlarıyla iletebilirsiniz.
 
 Katkılarınız için şimdiden teşekkürler. Hatasız imalatlar.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
